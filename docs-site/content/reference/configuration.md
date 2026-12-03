@@ -258,6 +258,8 @@ The index below follows the canonical config schema. A dash means no default or 
 | `search.keenable.api_key` | string | — | — |
 | `search.sofya.base_url` | string | — | — |
 | `search.sofya.api_key` | string | — | — |
+| `search.specstream.base_url` | string | — | — |
+| `search.specstream.api_key` | string | — | — |
 | `classify.default_provider` | string | `typesafe` | — |
 | `classify.providers.typesafe.type` | string | — | — |
 | `classify.providers.typesafe.api_key` | string | — | — |
@@ -1088,6 +1090,9 @@ search:
 
   sofya:
     api_key: ${SOFYA_API_KEY}
+
+  specstream:
+    api_key: ${SPECSTREAM_API_KEY}
 
   tavily:
     api_key: ${TAVILY_API_KEY}
